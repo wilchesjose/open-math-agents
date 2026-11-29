@@ -1,0 +1,40 @@
+15:58:45 merger: prepared sparse checkout for slot 24
+15:58:58 budget (App token, limit 15000): core 14435, graphql 9851, queue 12574, busy 33/40
+15:58:58 review disk: 35413 MB free, checkout budget 56
+15:58:58 budget pace: 62 calls/min, 54 min to reset, slots allowed 40
+15:58:58 budget windows: reset 1795971140, prior age 14, independent 40, allowed 40
+15:59:06 merger: prepared sparse checkout for slot 26
+15:59:06 merger: prepared sparse checkout for slot 27
+15:59:13 budget (App token, limit 15000): core 14409, graphql 9851, queue 12574, busy 35/40
+15:59:13 review disk: 34811 MB free, checkout budget 56
+15:59:13 budget pace: 76 calls/min, 54 min to reset, slots allowed 40
+15:59:13 budget windows: reset 1795971140, prior age 15, independent 40, allowed 40
+15:59:28 budget (App token, limit 15000): core 14826, graphql 9095, queue 12552, busy 35/40
+15:59:28 review disk: 35409 MB free, checkout budget 56
+15:59:29 budget windows: reset 1795971360, prior age 0, independent 32, allowed 32
+15:59:29 merger: prepared sparse checkout for slot 29
+15:59:29 merger: prepared sparse checkout for slot 28
+15:59:44 budget (App token, limit 15000): core 14378, graphql 9851, queue 12552, busy 31/40
+15:59:44 review disk: 35458 MB free, checkout budget 56
+15:59:44 budget pace: 70 calls/min, 53 min to reset, slots allowed 40
+15:59:44 budget windows: reset 1795971140, prior age 31, independent 40, allowed 32
+15:59:52 merger: prepared sparse checkout for slot 31
+15:59:52 merger: prepared sparse checkout for slot 30
+15:59:59 budget (App token, limit 15000): core 14344, graphql 9851, queue 12525, busy 32/40
+15:59:59 review disk: 35320 MB free, checkout budget 56
+16:00:00 budget pace: 92 calls/min, 53 min to reset, slots allowed 40
+16:00:00 budget windows: reset 1795971140, prior age 15, independent 40, allowed 32
+16:00:14 budget (App token, limit 15000): core 14783, graphql 9093, queue 12525, busy 31/32
+16:00:21 merger: prepared sparse checkout for slot 32
+16:00:29 budget (App token, limit 15000): core 14306, graphql 9851, queue 12511, busy 32/32
+16:00:44 budget (App token, limit 15000): core 14296, graphql 9851, queue 12511, busy 32/32
+16:00:44 budget pace: 40 calls/min, 52 min to reset, slots allowed 32
+16:00:47 writer head: shadow #81920 matched=yes ms=138
+16:00:58 budget (App token, limit 15000): core 14281, graphql 9851, queue 12483, busy 32/32
+16:00:58 budget pace: 48 calls/min, 52 min to reset, slots allowed 32
+16:01:13 budget (App token, limit 15000): core 14719, graphql 9091, queue 12483, busy 32/32
+16:01:28 budget (App token, limit 15000): core 14710, graphql 9091, queue 12479, busy 32/32
+16:01:28 budget pace: 44 calls/min, 55 min to reset, slots allowed 32
+16:01:43 budget (App token, limit 15000): core 14241, graphql 9851, queue 12479, busy 32/32
+16:01:58 budget (App token, limit 15000): core 14226, graphql 9851, queue 12441, busy 32/32
+16:01:58 budget pace: 49 calls/min, 51 min to reset, slots allowed 32
